@@ -1,4 +1,4 @@
-def find_mode(data)
+def find_mode(data):
   if not data:
     return None
   frequency = {}
@@ -13,7 +13,7 @@ def find_mode(data)
     if count == max_count:
       modes.append(num)
   return modes
-if __name__ ++ "__main__":
+if __name__ == "__main__":
   data = [1, 2, 2, 3, 3, 3, 4, 5]
   print("입력 데이터:", data)
   print("최빈값:", find_mode(data))
